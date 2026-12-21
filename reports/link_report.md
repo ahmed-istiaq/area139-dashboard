@@ -1,6 +1,6 @@
-# Area 139 link report - 2026-12-17T09:02:21+00:00
+# Area 139 link report - 2026-12-21T09:53:38+00:00
 
-Total 76 | OK 75 | BROKEN 1 | WARN 0 | SKIP 0
+Total 77 | OK 76 | BROKEN 1 | WARN 0 | SKIP 0
 
 > note: Supabase read failed: SUPABASE_KEY (or SUPABASE_SERVICE_KEY for backups) is not set.
 

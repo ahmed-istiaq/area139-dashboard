@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-21T09:53:38+00:00",
+  "generated_at": "2026-12-24T09:37:41+00:00",
   "summary": {
-    "BROKEN": 1,
+    "BROKEN": 2,
     "WARN": 0,
     "SKIP": 0,
-    "OK": 76,
+    "OK": 75,
     "total": 77
   },
   "notes": [
     "Supabase read failed: SUPABASE_KEY (or SUPABASE_SERVICE_KEY for backups) is not set."
   ],
   "results": [
+    {
+      "url": "https://t.me/medinote_139/133",
+      "status": "BROKEN",
+      "detail": "post not found / deleted",
+      "locations": [
+        {
+          "area": "Anatomy",
+          "section_id": "section-anatomy",
+          "card": "VisceraX",
+          "label": "Open in Telegram",
+          "origin": "Page",
+          "field": null,
+          "path": "Anatomy › VisceraX › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/#section-anatomy"
+        }
+      ],
+      "sources": [
+        "Anatomy › VisceraX › Open in Telegram"
+      ]
+    },
     {
       "url": "https://www.facebook.com/share/1CaAhKz5Vb/",
       "status": "BROKEN",
@@ -93,15 +113,15 @@
           "area": "Notes to read. Anatomy to see.",
           "section_id": "anatomy-vault",
           "card": null,
-          "label": "Anatomy VaultDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Vault ↗",
+          "label": "Anatomy AlbumDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Album ↗",
           "origin": "Page",
           "field": null,
-          "path": "Notes to read. Anatomy to see. › Anatomy VaultDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Vault ↗",
+          "path": "Notes to read. Anatomy to see. › Anatomy AlbumDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Album ↗",
           "site_link": "https://ahmed-istiaq.github.io/area139/#anatomy-vault"
         }
       ],
       "sources": [
-        "Notes to read. Anatomy to see. › Anatomy VaultDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Vault ↗"
+        "Notes to read. Anatomy to see. › Anatomy AlbumDissection videos and 3D anatomy Dissection videos3D bodyVisceraX guide Open Anatomy Album ↗"
       ]
     },
     {
@@ -880,26 +900,6 @@
       ],
       "sources": [
         "Anatomy › Story of Upper Limb › Open in Telegram"
-      ]
-    },
-    {
-      "url": "https://t.me/medinote_139/133",
-      "status": "OK",
-      "detail": "post reachable",
-      "locations": [
-        {
-          "area": "Anatomy",
-          "section_id": "section-anatomy",
-          "card": "VisceraX",
-          "label": "Open in Telegram",
-          "origin": "Page",
-          "field": null,
-          "path": "Anatomy › VisceraX › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-anatomy"
-        }
-      ],
-      "sources": [
-        "Anatomy › VisceraX › Open in Telegram"
       ]
     },
     {

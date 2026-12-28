@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:37:41+00:00",
+  "generated_at": "2026-12-28T10:36:56+00:00",
   "summary": {
     "BROKEN": 2,
     "WARN": 0,
@@ -143,10 +143,10 @@
           "area": "Page header",
           "section_id": null,
           "card": null,
-          "label": "Ahmed Istiaq ✓ RpMC-54 · SYSTEMS",
+          "label": "Ahmed’s MedJournal",
           "origin": "Page",
           "field": null,
-          "path": "Page header › Ahmed Istiaq ✓ RpMC-54 · SYSTEMS",
+          "path": "Page header › Ahmed’s MedJournal",
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
@@ -232,7 +232,7 @@
       ],
       "sources": [
         "Top of page › Portfolio",
-        "Page header › Ahmed Istiaq ✓ RpMC-54 · SYSTEMS",
+        "Page header › Ahmed’s MedJournal",
         "Navigation menu › Identity Matrix",
         "Navigation menu › Visual Diary",
         "Page header › Portfolio",
@@ -249,18 +249,18 @@
       "detail": "reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "RMU 1st Prof Written Question Bank",
           "label": "Download Here",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › RMU 1st Prof Written Question Bank › Download Here",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › RMU 1st Prof Written Question Bank › Download Here",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › RMU 1st Prof Written Question Bank › Download Here"
+        "Page section › RMU 1st Prof Written Question Bank › Download Here"
       ]
     },
     {
@@ -349,18 +349,18 @@
       "detail": "file reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "[Head-Neck] Prof Viva Card Questions",
           "label": "Download Here",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › [Head-Neck] Prof Viva Card Questions › Download Here",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › [Head-Neck] Prof Viva Card Questions › Download Here",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › [Head-Neck] Prof Viva Card Questions › Download Here"
+        "Page section › [Head-Neck] Prof Viva Card Questions › Download Here"
       ]
     },
     {
@@ -522,10 +522,10 @@
           "area": "Page header",
           "section_id": null,
           "card": null,
-          "label": "@AREA_139",
+          "label": "Join Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Page header › @AREA_139",
+          "path": "Page header › Join Telegram",
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
@@ -539,23 +539,23 @@
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
-          "area": "Area 139 — MediNote: Curated Medical Archive & Clinical Syntheses",
+          "area": "Ahmed’s MedJournal — MediNote: Curated Medical Archive & Clinical Syntheses",
           "section_id": null,
           "card": null,
           "label": "View Channel",
           "origin": "Page",
           "field": null,
-          "path": "Area 139 — MediNote: Curated Medical Archive & Clinical Syntheses › View Channel",
+          "path": "Ahmed’s MedJournal — MediNote: Curated Medical Archive & Clinical Syntheses › View Channel",
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
           "area": "Study Smarter - Remember more",
           "section_id": null,
           "card": null,
-          "label": "Join @AREA_139",
+          "label": "Join Ahmed’s MedJournal",
           "origin": "Page",
           "field": null,
-          "path": "Study Smarter - Remember more › Join @AREA_139",
+          "path": "Study Smarter - Remember more › Join Ahmed’s MedJournal",
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
@@ -572,10 +572,10 @@
           "area": "Top of page",
           "section_id": null,
           "card": null,
-          "label": "@AREA_139",
+          "label": "Ahmed’s MedJournal",
           "origin": "Page",
           "field": null,
-          "path": "Top of page › @AREA_139",
+          "path": "Top of page › Ahmed’s MedJournal",
           "site_link": "https://ahmed-istiaq.github.io/area139/"
         },
         {
@@ -611,12 +611,12 @@
       ],
       "sources": [
         "Top of page › MediNote on Telegram",
-        "Page header › @AREA_139",
+        "Page header › Join Telegram",
         "Page header › Join on Telegram",
-        "Area 139 — MediNote: Curated Medical Archive & Clinical Syntheses › View Channel",
-        "Study Smarter - Remember more › Join @AREA_139",
+        "Ahmed’s MedJournal — MediNote: Curated Medical Archive & Clinical Syntheses › View Channel",
+        "Study Smarter - Remember more › Join Ahmed’s MedJournal",
         "Top of page › Telegram",
-        "Top of page › @AREA_139",
+        "Top of page › Ahmed’s MedJournal",
         "MediNote: Curated Medical Archive & Clinical Syntheses › Join Channel",
         "MediNote: Curated Medical Archive & Clinical Syntheses › View Channel",
         "Ahmed Istiaq › Telegram"
@@ -628,18 +628,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Histotology & Embryology QB (1st Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Histotology & Embryology QB (1st Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Histotology & Embryology QB (1st Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Histotology & Embryology QB (1st Term) › Open in Telegram"
+        "Page section › Histotology & Embryology QB (1st Term) › Open in Telegram"
       ]
     },
     {
@@ -648,18 +648,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Anatomy Question Bank (1st Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Anatomy Question Bank (1st Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Anatomy Question Bank (1st Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Anatomy Question Bank (1st Term) › Open in Telegram"
+        "Page section › Anatomy Question Bank (1st Term) › Open in Telegram"
       ]
     },
     {
@@ -668,18 +668,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Biochemistry Question Bank(1st Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Biochemistry Question Bank(1st Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Biochemistry Question Bank(1st Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Biochemistry Question Bank(1st Term) › Open in Telegram"
+        "Page section › Biochemistry Question Bank(1st Term) › Open in Telegram"
       ]
     },
     {
@@ -688,18 +688,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Physiology Question Bank(1st Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Physiology Question Bank(1st Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Physiology Question Bank(1st Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Physiology Question Bank(1st Term) › Open in Telegram"
+        "Page section › Physiology Question Bank(1st Term) › Open in Telegram"
       ]
     },
     {
@@ -708,18 +708,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Physiology QB Item wise (Card-1)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Physiology QB Item wise (Card-1) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Physiology QB Item wise (Card-1) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Physiology QB Item wise (Card-1) › Open in Telegram"
+        "Page section › Physiology QB Item wise (Card-1) › Open in Telegram"
       ]
     },
     {
@@ -908,18 +908,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Physiology Question Bank(2nd Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Physiology Question Bank(2nd Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Physiology Question Bank(2nd Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Physiology Question Bank(2nd Term) › Open in Telegram"
+        "Page section › Physiology Question Bank(2nd Term) › Open in Telegram"
       ]
     },
     {
@@ -928,18 +928,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "Biochemistry Question Bank(2nd Term)",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › Biochemistry Question Bank(2nd Term) › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › Biochemistry Question Bank(2nd Term) › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › Biochemistry Question Bank(2nd Term) › Open in Telegram"
+        "Page section › Biochemistry Question Bank(2nd Term) › Open in Telegram"
       ]
     },
     {
@@ -1148,18 +1148,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "[THORAX] Prof Viva Card Questions",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › [THORAX] Prof Viva Card Questions › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › [THORAX] Prof Viva Card Questions › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › [THORAX] Prof Viva Card Questions › Open in Telegram"
+        "Page section › [THORAX] Prof Viva Card Questions › Open in Telegram"
       ]
     },
     {
@@ -1168,18 +1168,18 @@
       "detail": "post reachable",
       "locations": [
         {
-          "area": "Question Bank",
-          "section_id": "section-QB",
+          "area": "Page section",
+          "section_id": null,
           "card": "[ABDOMEN] Prof Viva Card Questions",
           "label": "Open in Telegram",
           "origin": "Page",
           "field": null,
-          "path": "Question Bank › [ABDOMEN] Prof Viva Card Questions › Open in Telegram",
-          "site_link": "https://ahmed-istiaq.github.io/area139/#section-QB"
+          "path": "Page section › [ABDOMEN] Prof Viva Card Questions › Open in Telegram",
+          "site_link": "https://ahmed-istiaq.github.io/area139/"
         }
       ],
       "sources": [
-        "Question Bank › [ABDOMEN] Prof Viva Card Questions › Open in Telegram"
+        "Page section › [ABDOMEN] Prof Viva Card Questions › Open in Telegram"
       ]
     },
     {
